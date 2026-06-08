@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+</head>
+<body>
+    <h1>Cadastro de Alunos</h1>
+    <p>Preencha o formulário abaixo para se cadastrar como aluno. Certifique-se de fornecer informações precisas e completas para garantir um processo de cadastro eficiente. Todos os campos são obrigatórios.</p>
+    <form action="processar_formulario.php" method="post">
+        <label for="nome"><strong>Nome:</strong></label>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <label for="email"><strong>Email:</strong></label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="idade"><strong>Idade:</strong></label>
+        <input type="number" id="idade" name="idade" required><br><br>
+
+        <label for="cidade"><strong>Data de Nascimento:</strong></label>
+        <input type="date" id="cidade" name="cidade" required><br><br>
+
+        <label for="numero"><strong>telefone:</strong></label>
+        <input type="text" id="numero" name="numero" required><br><br>
+
+        <label for="genero"><strong>Gênero:</strong></label>
+        <input type="radio" id="masculino" name="genero" value="masculino" required>
+
+        <label for="masculino">Masculino</label>
+        <input type="radio" id="feminino" name="genero" value="feminino" required>
+        <label for="feminino">Feminino</label><br><br>
+
+        <label for="Senha"><strong>Senha:</strong></label><br>
+        <input type="password" id="Senha" name="Senha" required><br><br>
+        <label for="opcao"><strong>Escolha a opção:</strong></label>
+        <select id="opcao" name="opcao" required>
+
+            <option value="">Selecione uma opção de turno</option>
+            <option value="radio">Matutino</option>
+            <option value="radio">Vespertino</option>
+            <option value="Radio">Noturno</option>
+        <input type="checkbox" id="cursos" name="cursos" value="sim" required>
+        <label for="cursos">Cursos de interesse</label><br>
+
+        <label for="cursos">Selecione <strong>até dois</strong> cursos de interesse</label><br>
+        <input type="checkbox" id="curso1" name="Design UX/UI" value="curso1">
+        <label for="curso1">Design UX/UI</label><br>
+        <input type="checkbox" id="curso2" name="Desenvolvimento Web" value="curso2">
+        <label for="curso2">Desenvolvimento Web</label><br>
+        <input type="checkbox" id="curso3" name="Data Science" value="curso3">
+        <label for="curso3">Data Science</label><br>
+        <input type="checkbox" id="curso4" name="Inteligência Artificial" value="curso4">
+        <label for="curso4">Inteligência Artificial</label><br>
+        <label for="aceitar">Aceito os termos e condições</label><br><br>
+            <p><strong>Observação:</strong> Ao enviar este formulário, você concorda com os nossos termos e condições de uso. Certifique-se de ler e entender as políticas de privacidade e os termos de serviço antes de prosseguir com o cadastro.</p>
+        </select><br><br>
+
+        <input type="submit" value="Enviar">
+</body>
+</html>
